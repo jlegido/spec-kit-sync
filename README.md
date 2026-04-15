@@ -56,7 +56,7 @@ Top Issues:
 
 ```bash
 # Install the extension
-specify extension add --from https://github.com/bgervin/spec-kit-sync/archive/refs/heads/master.zip
+specify extension add sync --from https://github.com/bgervin/spec-kit-sync/archive/refs/heads/master.zip
 
 # Analyze your project
 /speckit.sync.analyze
@@ -170,7 +170,7 @@ Result: 15 specs, documented architecture, AI agents aligned with reality.
 
 ```bash
 # From URL
-specify extension add --from https://github.com/bgervin/spec-kit-sync/archive/refs/heads/master.zip
+specify extension add sync --from https://github.com/bgervin/spec-kit-sync/archive/refs/heads/master.zip
 
 # Development mode (local clone)
 specify extension add --dev /path/to/spec-kit-sync
